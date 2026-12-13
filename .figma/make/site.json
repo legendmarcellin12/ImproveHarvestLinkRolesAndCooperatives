@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Manage cooperative farming, harvest collection, inventory and sales while connecting farmers, managers and collection officers with buyers through a multi-cooperative marketplace.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
